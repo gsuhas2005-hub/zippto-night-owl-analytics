@@ -1,0 +1,5 @@
+metric,value
+Total raw order rows,340249
+UTC-stamped rows,102224
+Not UTC-stamped rows,238025
+Missing timestamps,0

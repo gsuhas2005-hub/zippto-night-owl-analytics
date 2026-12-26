@@ -1,0 +1,57 @@
+# Python environments, caches and local editor settings
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.pgpass
+pgpass.conf
+*credentials*
+*secrets*
+*password*
+*.log
+
+# Raw/cleaned data and database files
+data/
+*.dump
+*.backup
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.xlsx
+*.xls
+*.zip
+
+# Power BI models can include imported data and local settings
+*.pbix
+*.pbit
+
+# Default to private CSVs and outputs; allow-list reviewed aggregates only
+*.csv
+outputs/*
+!outputs/q02_city_net_gmv.csv
+!outputs/weekly_experiment_results.csv
+!outputs/weekly_night_orders.csv
+!outputs/night_order_forecast.csv
+!outputs/data_dictionary.csv
+!outputs/table_relationships.csv
+!outputs/q11_utc_timestamp_audit.csv
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak

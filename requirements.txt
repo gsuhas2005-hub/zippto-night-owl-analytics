@@ -1,0 +1,8 @@
+# Starter dependencies for the Zippto Night Owl Python analysis.
+# Versions are intentionally unpinned: the local script imports and
+# installed versions have not been independently checked.
+pandas
+numpy
+scipy
+psycopg[binary]
+# Optional: add matplotlib or other libraries if your scripts import them.

@@ -1,0 +1,7 @@
+"table_name","constraint_type","column_name","referenced_table","referenced_column"
+"cost_rider_by_hour","PRIMARY KEY","hour","cost_rider_by_hour","hour"
+"customers","PRIMARY KEY","customer_id","customers","customer_id"
+"experiment_assignments","PRIMARY KEY","customer_id","experiment_assignments","customer_id"
+"orders","PRIMARY KEY","order_id","orders","order_id"
+"riders","PRIMARY KEY","rider_id","riders","rider_id"
+"stores","PRIMARY KEY","store_id","stores","store_id"

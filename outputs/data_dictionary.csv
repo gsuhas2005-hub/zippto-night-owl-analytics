@@ -1,0 +1,38 @@
+"table_name","column_position","column_name","data_type","is_nullable","column_default"
+"cost_rider_by_hour",1,"hour","smallint","NO",NULL
+"cost_rider_by_hour",2,"rider_cost_per_order","numeric","YES",NULL
+"customers",1,"customer_id","character varying","NO",NULL
+"customers",2,"city","character varying","YES",NULL
+"customers",3,"signup_date","date","YES",NULL
+"data_quality_audit",1,"check","character varying","YES",NULL
+"data_quality_audit",2,"value","character varying","YES",NULL
+"data_quality_audit",3,"details","text","YES",NULL
+"experiment_assignments",1,"customer_id","character varying","NO",NULL
+"experiment_assignments",2,"experiment_group","character varying","YES",NULL
+"experiment_assignments",3,"assigned_at","date","YES",NULL
+"orders",1,"order_id","character varying","NO",NULL
+"orders",2,"customer_id","character varying","YES",NULL
+"orders",3,"store_id","character varying","YES",NULL
+"orders",4,"rider_id","character varying","YES",NULL
+"orders",5,"city","character varying","YES",NULL
+"orders",6,"created_at","character varying","YES",NULL
+"orders",7,"source_system","character varying","YES",NULL
+"orders",8,"status","character varying","YES",NULL
+"orders",9,"gmv","numeric","YES",NULL
+"orders",10,"discount","numeric","YES",NULL
+"orders",11,"delivery_fee","numeric","YES",NULL
+"orders",12,"promo_code","character varying","YES",NULL
+"orders",13,"promised_minutes","integer","YES",NULL
+"orders",14,"delivered_minutes","numeric","YES",NULL
+"orders",15,"is_test","boolean","YES",NULL
+"orders",16,"created_at_utc","timestamp with time zone","YES",NULL
+"orders",17,"created_at_ist","timestamp without time zone","YES",NULL
+"orders",18,"order_date","date","YES",NULL
+"orders",19,"order_hour","smallint","YES",NULL
+"orders",20,"source_systems","character varying","YES",NULL
+"orders",21,"hour_band","character varying","YES",NULL
+"riders",1,"rider_id","character varying","NO",NULL
+"riders",2,"city","character varying","YES",NULL
+"stores",1,"store_id","character varying","NO",NULL
+"stores",2,"city","character varying","YES",NULL
+"stores",3,"night_enabled","boolean","YES",NULL
