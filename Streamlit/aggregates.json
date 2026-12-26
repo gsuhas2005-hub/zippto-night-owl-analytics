@@ -1,0 +1,680 @@
+{
+  "meta": {
+    "launch": "2026-09-28",
+    "last_record_date": "2026-11-23",
+    "fixed_cost_nights": 57,
+    "night_enabled_stores": 16,
+    "cost_sheet": {
+      "gross_margin_on_goods": 0.22,
+      "packaging_cost_per_order": 7.0,
+      "night_store_cost_per_store_per_night_inr": 2300.0,
+      "notes": "Net revenue = 22% of (GMV - discount) + delivery fee. Night store cost applies to night-enabled stores for every night (00:00-04:00 IST) since launch, spread over that store-night's orders."
+    },
+    "scope": "Aggregate-only data; post-launch unless marked otherwise."
+  },
+  "audit": {
+    "raw_rows": 340249,
+    "test_rows_excluded": 917,
+    "duplicates_removed": 3685,
+    "cleaned_rows": 335647,
+    "delivered_full_period": 316981,
+    "final_duplicate_ids": 0,
+    "utc_z_rows": 102224
+  },
+  "repeat": {
+    "night_customers": 8968,
+    "repeat_night_customers": 7687,
+    "repeat_rate": 0.8571587867975022
+  },
+  "segments": [
+    {
+      "city": "Bengaluru",
+      "band": "Day",
+      "delivered_orders": 48679,
+      "delivered_gmv": 27962302.45,
+      "refunded_gmv": 464301.13,
+      "sla_eligible": 48679,
+      "on_time_orders": 32350,
+      "modeled_revenue": 6756590.363,
+      "rider_cost": 1694742.0,
+      "packaging_cost": 340753.0,
+      "fixed_store_cost": 0,
+      "contribution": 4721095.363
+    },
+    {
+      "city": "Bengaluru",
+      "band": "Night",
+      "delivered_orders": 10070,
+      "delivered_gmv": 4806626.25,
+      "refunded_gmv": 184738.82,
+      "sla_eligible": 10070,
+      "on_time_orders": 8082,
+      "modeled_revenue": 1151934.2772,
+      "rider_cost": 584060.0,
+      "packaging_cost": 70490.0,
+      "fixed_store_cost": 524400.0,
+      "contribution": -27015.7228
+    },
+    {
+      "city": "Gurugram",
+      "band": "Day",
+      "delivered_orders": 25770,
+      "delivered_gmv": 14882048.36,
+      "refunded_gmv": 249175.22,
+      "sla_eligible": 25770,
+      "on_time_orders": 17061,
+      "modeled_revenue": 3593260.1242,
+      "rider_cost": 897068.0,
+      "packaging_cost": 180390.0,
+      "fixed_store_cost": 0,
+      "contribution": 2515802.1242
+    },
+    {
+      "city": "Gurugram",
+      "band": "Night",
+      "delivered_orders": 5239,
+      "delivered_gmv": 2469618.56,
+      "refunded_gmv": 88577.68,
+      "sla_eligible": 5239,
+      "on_time_orders": 4187,
+      "modeled_revenue": 590355.0482,
+      "rider_cost": 303862.0,
+      "packaging_cost": 36673.0,
+      "fixed_store_cost": 524400.0,
+      "contribution": -274579.9518
+    },
+    {
+      "city": "Hyderabad",
+      "band": "Day",
+      "delivered_orders": 25581,
+      "delivered_gmv": 14712791.02,
+      "refunded_gmv": 229328.89,
+      "sla_eligible": 25581,
+      "on_time_orders": 17091,
+      "modeled_revenue": 3554118.0072,
+      "rider_cost": 890202.0,
+      "packaging_cost": 179067.0,
+      "fixed_store_cost": 0,
+      "contribution": 2484849.0072
+    },
+    {
+      "city": "Hyderabad",
+      "band": "Night",
+      "delivered_orders": 5061,
+      "delivered_gmv": 2420228.8,
+      "refunded_gmv": 90710.04,
+      "sla_eligible": 5061,
+      "on_time_orders": 4053,
+      "modeled_revenue": 580268.8256,
+      "rider_cost": 293538.0,
+      "packaging_cost": 35427.0,
+      "fixed_store_cost": 524400.0,
+      "contribution": -273096.1744
+    },
+    {
+      "city": "Mumbai",
+      "band": "Day",
+      "delivered_orders": 44353,
+      "delivered_gmv": 25506509.35,
+      "refunded_gmv": 436079.43,
+      "sla_eligible": 44353,
+      "on_time_orders": 29634,
+      "modeled_revenue": 6163296.2648,
+      "rider_cost": 1544258.0,
+      "packaging_cost": 310471.0,
+      "fixed_store_cost": 0,
+      "contribution": 4308567.2648
+    },
+    {
+      "city": "Mumbai",
+      "band": "Night",
+      "delivered_orders": 8973,
+      "delivered_gmv": 4243680.65,
+      "refunded_gmv": 153085.98,
+      "sla_eligible": 8973,
+      "on_time_orders": 7244,
+      "modeled_revenue": 1014023.4194,
+      "rider_cost": 520434.0,
+      "packaging_cost": 62811.0,
+      "fixed_store_cost": 524400.0,
+      "contribution": -93621.5806
+    }
+  ],
+  "weekly_orders": [
+    {
+      "week_start": "2026-09-28",
+      "city": "Bengaluru",
+      "band": "Day",
+      "delivered_orders": 6095
+    },
+    {
+      "week_start": "2026-09-28",
+      "city": "Bengaluru",
+      "band": "Night",
+      "delivered_orders": 1387
+    },
+    {
+      "week_start": "2026-09-28",
+      "city": "Gurugram",
+      "band": "Day",
+      "delivered_orders": 3233
+    },
+    {
+      "week_start": "2026-09-28",
+      "city": "Gurugram",
+      "band": "Night",
+      "delivered_orders": 642
+    },
+    {
+      "week_start": "2026-09-28",
+      "city": "Hyderabad",
+      "band": "Day",
+      "delivered_orders": 3199
+    },
+    {
+      "week_start": "2026-09-28",
+      "city": "Hyderabad",
+      "band": "Night",
+      "delivered_orders": 697
+    },
+    {
+      "week_start": "2026-09-28",
+      "city": "Mumbai",
+      "band": "Day",
+      "delivered_orders": 5481
+    },
+    {
+      "week_start": "2026-09-28",
+      "city": "Mumbai",
+      "band": "Night",
+      "delivered_orders": 1220
+    },
+    {
+      "week_start": "2026-10-05",
+      "city": "Bengaluru",
+      "band": "Day",
+      "delivered_orders": 6090
+    },
+    {
+      "week_start": "2026-10-05",
+      "city": "Bengaluru",
+      "band": "Night",
+      "delivered_orders": 1302
+    },
+    {
+      "week_start": "2026-10-05",
+      "city": "Gurugram",
+      "band": "Day",
+      "delivered_orders": 3187
+    },
+    {
+      "week_start": "2026-10-05",
+      "city": "Gurugram",
+      "band": "Night",
+      "delivered_orders": 687
+    },
+    {
+      "week_start": "2026-10-05",
+      "city": "Hyderabad",
+      "band": "Day",
+      "delivered_orders": 3271
+    },
+    {
+      "week_start": "2026-10-05",
+      "city": "Hyderabad",
+      "band": "Night",
+      "delivered_orders": 649
+    },
+    {
+      "week_start": "2026-10-05",
+      "city": "Mumbai",
+      "band": "Day",
+      "delivered_orders": 5595
+    },
+    {
+      "week_start": "2026-10-05",
+      "city": "Mumbai",
+      "band": "Night",
+      "delivered_orders": 1128
+    },
+    {
+      "week_start": "2026-10-12",
+      "city": "Bengaluru",
+      "band": "Day",
+      "delivered_orders": 6039
+    },
+    {
+      "week_start": "2026-10-12",
+      "city": "Bengaluru",
+      "band": "Night",
+      "delivered_orders": 1316
+    },
+    {
+      "week_start": "2026-10-12",
+      "city": "Gurugram",
+      "band": "Day",
+      "delivered_orders": 3270
+    },
+    {
+      "week_start": "2026-10-12",
+      "city": "Gurugram",
+      "band": "Night",
+      "delivered_orders": 686
+    },
+    {
+      "week_start": "2026-10-12",
+      "city": "Hyderabad",
+      "band": "Day",
+      "delivered_orders": 3233
+    },
+    {
+      "week_start": "2026-10-12",
+      "city": "Hyderabad",
+      "band": "Night",
+      "delivered_orders": 656
+    },
+    {
+      "week_start": "2026-10-12",
+      "city": "Mumbai",
+      "band": "Day",
+      "delivered_orders": 5635
+    },
+    {
+      "week_start": "2026-10-12",
+      "city": "Mumbai",
+      "band": "Night",
+      "delivered_orders": 1133
+    },
+    {
+      "week_start": "2026-10-19",
+      "city": "Bengaluru",
+      "band": "Day",
+      "delivered_orders": 6162
+    },
+    {
+      "week_start": "2026-10-19",
+      "city": "Bengaluru",
+      "band": "Night",
+      "delivered_orders": 1221
+    },
+    {
+      "week_start": "2026-10-19",
+      "city": "Gurugram",
+      "band": "Day",
+      "delivered_orders": 3182
+    },
+    {
+      "week_start": "2026-10-19",
+      "city": "Gurugram",
+      "band": "Night",
+      "delivered_orders": 657
+    },
+    {
+      "week_start": "2026-10-19",
+      "city": "Hyderabad",
+      "band": "Day",
+      "delivered_orders": 3214
+    },
+    {
+      "week_start": "2026-10-19",
+      "city": "Hyderabad",
+      "band": "Night",
+      "delivered_orders": 608
+    },
+    {
+      "week_start": "2026-10-19",
+      "city": "Mumbai",
+      "band": "Day",
+      "delivered_orders": 5539
+    },
+    {
+      "week_start": "2026-10-19",
+      "city": "Mumbai",
+      "band": "Night",
+      "delivered_orders": 1074
+    },
+    {
+      "week_start": "2026-10-26",
+      "city": "Bengaluru",
+      "band": "Day",
+      "delivered_orders": 6043
+    },
+    {
+      "week_start": "2026-10-26",
+      "city": "Bengaluru",
+      "band": "Night",
+      "delivered_orders": 1230
+    },
+    {
+      "week_start": "2026-10-26",
+      "city": "Gurugram",
+      "band": "Day",
+      "delivered_orders": 3221
+    },
+    {
+      "week_start": "2026-10-26",
+      "city": "Gurugram",
+      "band": "Night",
+      "delivered_orders": 632
+    },
+    {
+      "week_start": "2026-10-26",
+      "city": "Hyderabad",
+      "band": "Day",
+      "delivered_orders": 3148
+    },
+    {
+      "week_start": "2026-10-26",
+      "city": "Hyderabad",
+      "band": "Night",
+      "delivered_orders": 614
+    },
+    {
+      "week_start": "2026-10-26",
+      "city": "Mumbai",
+      "band": "Day",
+      "delivered_orders": 5472
+    },
+    {
+      "week_start": "2026-10-26",
+      "city": "Mumbai",
+      "band": "Night",
+      "delivered_orders": 1062
+    },
+    {
+      "week_start": "2026-11-02",
+      "city": "Bengaluru",
+      "band": "Day",
+      "delivered_orders": 6123
+    },
+    {
+      "week_start": "2026-11-02",
+      "city": "Bengaluru",
+      "band": "Night",
+      "delivered_orders": 1217
+    },
+    {
+      "week_start": "2026-11-02",
+      "city": "Gurugram",
+      "band": "Day",
+      "delivered_orders": 3283
+    },
+    {
+      "week_start": "2026-11-02",
+      "city": "Gurugram",
+      "band": "Night",
+      "delivered_orders": 654
+    },
+    {
+      "week_start": "2026-11-02",
+      "city": "Hyderabad",
+      "band": "Day",
+      "delivered_orders": 3137
+    },
+    {
+      "week_start": "2026-11-02",
+      "city": "Hyderabad",
+      "band": "Night",
+      "delivered_orders": 629
+    },
+    {
+      "week_start": "2026-11-02",
+      "city": "Mumbai",
+      "band": "Day",
+      "delivered_orders": 5614
+    },
+    {
+      "week_start": "2026-11-02",
+      "city": "Mumbai",
+      "band": "Night",
+      "delivered_orders": 1137
+    },
+    {
+      "week_start": "2026-11-09",
+      "city": "Bengaluru",
+      "band": "Day",
+      "delivered_orders": 6118
+    },
+    {
+      "week_start": "2026-11-09",
+      "city": "Bengaluru",
+      "band": "Night",
+      "delivered_orders": 1174
+    },
+    {
+      "week_start": "2026-11-09",
+      "city": "Gurugram",
+      "band": "Day",
+      "delivered_orders": 3189
+    },
+    {
+      "week_start": "2026-11-09",
+      "city": "Gurugram",
+      "band": "Night",
+      "delivered_orders": 662
+    },
+    {
+      "week_start": "2026-11-09",
+      "city": "Hyderabad",
+      "band": "Day",
+      "delivered_orders": 3155
+    },
+    {
+      "week_start": "2026-11-09",
+      "city": "Hyderabad",
+      "band": "Night",
+      "delivered_orders": 623
+    },
+    {
+      "week_start": "2026-11-09",
+      "city": "Mumbai",
+      "band": "Day",
+      "delivered_orders": 5519
+    },
+    {
+      "week_start": "2026-11-09",
+      "city": "Mumbai",
+      "band": "Night",
+      "delivered_orders": 1108
+    },
+    {
+      "week_start": "2026-11-16",
+      "city": "Bengaluru",
+      "band": "Day",
+      "delivered_orders": 6009
+    },
+    {
+      "week_start": "2026-11-16",
+      "city": "Bengaluru",
+      "band": "Night",
+      "delivered_orders": 1223
+    },
+    {
+      "week_start": "2026-11-16",
+      "city": "Gurugram",
+      "band": "Day",
+      "delivered_orders": 3205
+    },
+    {
+      "week_start": "2026-11-16",
+      "city": "Gurugram",
+      "band": "Night",
+      "delivered_orders": 619
+    },
+    {
+      "week_start": "2026-11-16",
+      "city": "Hyderabad",
+      "band": "Day",
+      "delivered_orders": 3224
+    },
+    {
+      "week_start": "2026-11-16",
+      "city": "Hyderabad",
+      "band": "Night",
+      "delivered_orders": 585
+    },
+    {
+      "week_start": "2026-11-16",
+      "city": "Mumbai",
+      "band": "Day",
+      "delivered_orders": 5498
+    },
+    {
+      "week_start": "2026-11-16",
+      "city": "Mumbai",
+      "band": "Night",
+      "delivered_orders": 1111
+    }
+  ],
+  "experiment": [
+    {
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "night_orders": 13589,
+      "orders_per_user": 0.6501291742416994
+    },
+    {
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "night_orders": 15754,
+      "orders_per_user": 0.74670584889563
+    }
+  ],
+  "experiment_weekly": [
+    {
+      "week_start": "2026-09-28",
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "total_night_orders": 1659,
+      "orders_per_user": 0.07937039517749497
+    },
+    {
+      "week_start": "2026-09-28",
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "total_night_orders": 2287,
+      "orders_per_user": 0.10839890036970329
+    },
+    {
+      "week_start": "2026-10-05",
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "total_night_orders": 1649,
+      "orders_per_user": 0.07889197206008994
+    },
+    {
+      "week_start": "2026-10-05",
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "total_night_orders": 2117,
+      "orders_per_user": 0.10034126457484122
+    },
+    {
+      "week_start": "2026-10-12",
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "total_night_orders": 1779,
+      "orders_per_user": 0.08511147258635537
+    },
+    {
+      "week_start": "2026-10-12",
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "total_night_orders": 2012,
+      "orders_per_user": 0.09536448952507347
+    },
+    {
+      "week_start": "2026-10-19",
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "total_night_orders": 1652,
+      "orders_per_user": 0.07903549899531145
+    },
+    {
+      "week_start": "2026-10-19",
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "total_night_orders": 1908,
+      "orders_per_user": 0.09043511233292255
+    },
+    {
+      "week_start": "2026-10-26",
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "total_night_orders": 1675,
+      "orders_per_user": 0.08013587216534303
+    },
+    {
+      "week_start": "2026-10-26",
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "total_night_orders": 1863,
+      "orders_per_user": 0.08830220874016495
+    },
+    {
+      "week_start": "2026-11-02",
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "total_night_orders": 1703,
+      "orders_per_user": 0.08147545689407712
+    },
+    {
+      "week_start": "2026-11-02",
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "total_night_orders": 1934,
+      "orders_per_user": 0.09166745663096028
+    },
+    {
+      "week_start": "2026-11-09",
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "total_night_orders": 1711,
+      "orders_per_user": 0.08185819538800115
+    },
+    {
+      "week_start": "2026-11-09",
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "total_night_orders": 1856,
+      "orders_per_user": 0.08797042373684709
+    },
+    {
+      "week_start": "2026-11-16",
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "total_night_orders": 1761,
+      "orders_per_user": 0.08425031097502632
+    },
+    {
+      "week_start": "2026-11-16",
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "total_night_orders": 1777,
+      "orders_per_user": 0.08422599298511707
+    }
+  ],
+  "experiment_stats": {
+    "p_value": 1.6609750493178342e-10,
+    "ci_low": 0.06696001601422705,
+    "ci_high": 0.12619333329363416
+  },
+  "forecast": [
+    {
+      "week_start": "2026-11-23",
+      "forecast_night_orders": 3581
+    },
+    {
+      "week_start": "2026-11-30",
+      "forecast_night_orders": 3581
+    },
+    {
+      "week_start": "2026-12-07",
+      "forecast_night_orders": 3581
+    },
+    {
+      "week_start": "2026-12-14",
+      "forecast_night_orders": 3581
+    }
+  ]
+}
